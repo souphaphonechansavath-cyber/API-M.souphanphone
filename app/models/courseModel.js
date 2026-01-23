@@ -22,14 +22,12 @@ module.exports = {
     getAllCourses
 };
 // const sql = require("./db");
-
 // //constructor
 const course = function (course) {
     this.pro_name = course.pro_name;
     this.price = course.price;
     this.cat_id = course.cat_id;
 };
-
 //fetch all date
 course.getAll = result => {
     sql.query("SELECT * FROM product", (err, res) => {
@@ -38,10 +36,8 @@ course.getAll = result => {
             result(null, err);
             return;
         }
-
         console.log("course: ", res);
         result(null, res)
     })
     };
-
     module.exports = course;

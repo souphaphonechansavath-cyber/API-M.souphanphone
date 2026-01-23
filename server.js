@@ -1,6 +1,7 @@
+// ESS
 const exprss = require("express");
+// exprss ເປັນເຄື່ອງມືໃນການສ້າງເວັບເຊີບເວີ
 const bodyParser = require("body-parser");
-
 const app = exprss();
 
 // parse requests of content-type: application/json
@@ -15,7 +16,7 @@ app.get("/", (req, res) => {
 });
 
 require("./app/routes/productRoute")(app);
-
+require("./app/routes/user.route")(app);
 
 // set port, listen for requests
 const PORT = process.env.PORT || 3000;
